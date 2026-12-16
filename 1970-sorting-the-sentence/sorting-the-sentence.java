@@ -10,10 +10,7 @@ class Solution {
             int index=Integer.parseInt(st);
             ans[index-1]=words[i].substring(0,len-1);
         }
-        //System.out.println(ans[1]);
         String result = String.join(" ", ans);
-        return result;
-
-        
+        return result;    
     }
 }
