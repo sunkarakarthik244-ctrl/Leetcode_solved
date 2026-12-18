@@ -9,6 +9,7 @@
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/0134-gas-station) |
+| [1470-shuffle-the-array](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/1929-concatenation-of-array) |
 ## Greedy
 |  |
