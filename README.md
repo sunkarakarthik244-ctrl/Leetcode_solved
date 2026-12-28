@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/0008-string-to-integer-atoi) |
+| [3894-traffic-signal-color](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -20,6 +21,7 @@
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/1929-concatenation-of-array) |
+| [3894-traffic-signal-color](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -32,4 +34,8 @@
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/0645-set-mismatch) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
