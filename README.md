@@ -38,4 +38,20 @@
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/3894-traffic-signal-color) |
+## Stack
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/0144-binary-tree-preorder-traversal) |
+## Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/0144-binary-tree-preorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/0144-binary-tree-preorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
