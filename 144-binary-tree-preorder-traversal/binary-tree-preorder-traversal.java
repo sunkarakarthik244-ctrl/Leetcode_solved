@@ -15,15 +15,14 @@
  */
 class Solution {
     public List<Integer> preorderTraversal(TreeNode root) {
-        if(root == null){
+        if (root == null) {
             return new ArrayList<>();
         }
-        ArrayList<Integer> ls=new ArrayList<>();
+        ArrayList<Integer> ls = new ArrayList<>();
         ls.add(root.val);
         ls.addAll(preorderTraversal(root.left));
         ls.addAll(preorderTraversal(root.right));
         return ls;
 
-        
     }
 }
