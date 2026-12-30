@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/0008-string-to-integer-atoi) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
@@ -13,6 +14,7 @@
 | [0645-set-mismatch](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/0645-set-mismatch) |
 | [1470-shuffle-the-array](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/1929-concatenation-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Greedy
 |  |
 | ------- |
@@ -26,6 +28,7 @@
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/0645-set-mismatch) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -54,4 +57,8 @@
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/0144-binary-tree-preorder-traversal) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
