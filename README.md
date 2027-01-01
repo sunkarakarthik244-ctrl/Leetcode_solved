@@ -16,10 +16,12 @@
 | [1470-shuffle-the-array](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/1929-concatenation-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2202-maximize-the-topmost-element-after-k-moves](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 ## Greedy
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/0134-gas-station) |
+| [2202-maximize-the-topmost-element-after-k-moves](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 ## Simulation
 |  |
 | ------- |
