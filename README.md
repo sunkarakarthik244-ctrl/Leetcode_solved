@@ -7,6 +7,7 @@
 | [0008-string-to-integer-atoi](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/0008-string-to-integer-atoi) |
 | [0451-sort-characters-by-frequency](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/0451-sort-characters-by-frequency) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/3083-existence-of-a-substring-in-a-string-and-its-reverse) |
 | [3894-traffic-signal-color](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
@@ -33,6 +34,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/0451-sort-characters-by-frequency) |
 | [0645-set-mismatch](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/0645-set-mismatch) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/sunkarakarthik244-ctrl/Leetcode_solved/tree/master/3083-existence-of-a-substring-in-a-string-and-its-reverse) |
 ## Bit Manipulation
 |  |
 | ------- |
